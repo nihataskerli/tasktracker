@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+}
+
+.card {
+    width: 380px;
+    border: 1px solid #e0e0e0;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.card-content {
+    padding: 25px 40px;
+    border-top: 30px solid #ebae34
+}
+
+h1 {
+    font-size: 36px;
+    margin: 15px 0 20px 0;
+    font-weight: 900;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+}
+
+.sort-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 8px;
+    margin-top: -10px; 
+}
+
+#sortBtn {
+    width: 30px; 
+    cursor: pointer;
+    opacity: 0.3;
+    transition: 0.2s;
+}
+
+.input-wrapper.gizli {
+    display: none;
+}
+
+.input-wrapper {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 1px solid #dcdcdc;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 16px;
+}
+
+
+#clearInput {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px; 
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 35px;
+    
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    
+}
+
+.task-actions img {
+    width: 22px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+#addBtn {
+    background-color: #8a3ffc;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.plus-box {
+    background-color: #9d5dfc;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    border-radius: 50%;
+}
+
+.btn-text {
+    padding: 0 35px 0 25px;
+    font-size: 20px;
+    
+}
