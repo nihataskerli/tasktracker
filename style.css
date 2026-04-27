@@ -9,6 +9,11 @@ body {
     margin: 0;
 }
 
+
+ul li{
+    word-break: break-all;
+}
+
 .card {
     width: 380px;
     border: 1px solid #e0e0e0;
